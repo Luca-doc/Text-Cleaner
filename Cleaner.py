@@ -1,6 +1,3 @@
------BEGIN PGP SIGNED MESSAGE-----
-Hash: SHA512
-
 import re
 import sys
 import unicodedata
@@ -78,12 +75,3 @@ if __name__ == "__main__":
     print(testo_finale)
     print("\n" + "=" * 50)
 
------BEGIN PGP SIGNATURE-----
-
-wroEARYKAG0FgmsQaWcJEGk+RdxQv29tRRQAAAAAABwAIHNhbHRAbm90YXRp
-b25zLm9wZW5wZ3Bqcy5vcmfFJ1WVMyuxvthHk7q/6ZQISTk4nrbwZ3OAPw+L
-jA/8ixYhBKvM1XApJFO5swRoPGk+RdxQv29tAAAWqgD2MW3mOln5GYl2uE6s
-IGSDCD8wkKlCqfCg7MqVS6nlFQD/TnX8RYc++2D9hUKx+lmOBI+di6BlZeo5
-OXU+eV5g2A4=
-=PYBX
------END PGP SIGNATURE-----
